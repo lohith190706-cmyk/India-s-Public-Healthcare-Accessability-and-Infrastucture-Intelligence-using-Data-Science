@@ -1,0 +1,175 @@
+{
+    "dataset_metadata": {
+        "total_observations_N": 23,
+        "selected_features_count": 6,
+        "selected_features": [
+            "C_Section_Rate_Pct",
+            "Low_Birth_Weight_Rate_Pct",
+            "Early_ANC_Registration_Rate_Pct",
+            "Delivery_Capture_Rate_Pct",
+            "Rural_Facility_Share_Pct",
+            "Log10_Inst_Deliveries"
+        ]
+    },
+    "primary_model_recommendation": {
+        "algorithm": "K-Means",
+        "optimal_k": 3,
+        "inertia": 71.43,
+        "silhouette_score": 0.4282,
+        "davies_bouldin_index": 0.7717,
+        "calinski_harabasz_index": 9.32,
+        "cluster_sizes": {
+            "1": 19,
+            "0": 3,
+            "2": 1
+        },
+        "selection_rationale": "k=3 provides the optimal trade-off between inertia reduction ('elbow') and silhouette score, segmenting the 23 districts into clear urban-tertiary, rural-primary, and isolated hill healthcare archetypes."
+    },
+    "benchmark_model_comparison": {
+        "algorithm": "Agglomerative Hierarchical (Ward)",
+        "k": 3,
+        "silhouette_score": 0.3956,
+        "davies_bouldin_index": 0.8821,
+        "calinski_harabasz_index": 9.18,
+        "cluster_sizes": {
+            "0": 18,
+            "1": 4,
+            "2": 1
+        }
+    },
+    "detailed_k_sweep": {
+        "kmeans": [
+            {
+                "k": 2,
+                "inertia": 92.21,
+                "silhouette_score": 0.3695,
+                "davies_bouldin_index": 1.3048,
+                "calinski_harabasz_index": 10.43,
+                "cluster_sizes": {
+                    "0": 17,
+                    "1": 6
+                }
+            },
+            {
+                "k": 3,
+                "inertia": 71.43,
+                "silhouette_score": 0.4282,
+                "davies_bouldin_index": 0.7717,
+                "calinski_harabasz_index": 9.32,
+                "cluster_sizes": {
+                    "1": 19,
+                    "0": 3,
+                    "2": 1
+                }
+            },
+            {
+                "k": 4,
+                "inertia": 53.04,
+                "silhouette_score": 0.2006,
+                "davies_bouldin_index": 1.0268,
+                "calinski_harabasz_index": 10.15,
+                "cluster_sizes": {
+                    "0": 10,
+                    "1": 9,
+                    "2": 3,
+                    "3": 1
+                }
+            },
+            {
+                "k": 5,
+                "inertia": 40.95,
+                "silhouette_score": 0.2091,
+                "davies_bouldin_index": 0.9584,
+                "calinski_harabasz_index": 10.66,
+                "cluster_sizes": {
+                    "0": 11,
+                    "3": 6,
+                    "2": 3,
+                    "1": 2,
+                    "4": 1
+                }
+            },
+            {
+                "k": 6,
+                "inertia": 30.66,
+                "silhouette_score": 0.2444,
+                "davies_bouldin_index": 0.8289,
+                "calinski_harabasz_index": 11.9,
+                "cluster_sizes": {
+                    "0": 7,
+                    "3": 6,
+                    "2": 5,
+                    "1": 2,
+                    "4": 2,
+                    "5": 1
+                }
+            }
+        ],
+        "agglomerative": [
+            {
+                "k": 2,
+                "silhouette_score": 0.4021,
+                "davies_bouldin_index": 1.2692,
+                "calinski_harabasz_index": 10.34,
+                "cluster_sizes": {
+                    "1": 18,
+                    "0": 5
+                }
+            },
+            {
+                "k": 3,
+                "silhouette_score": 0.3956,
+                "davies_bouldin_index": 0.8821,
+                "calinski_harabasz_index": 9.18,
+                "cluster_sizes": {
+                    "0": 18,
+                    "1": 4,
+                    "2": 1
+                }
+            },
+            {
+                "k": 4,
+                "silhouette_score": 0.2108,
+                "davies_bouldin_index": 1.0346,
+                "calinski_harabasz_index": 9.22,
+                "cluster_sizes": {
+                    "1": 11,
+                    "3": 7,
+                    "0": 4,
+                    "2": 1
+                }
+            },
+            {
+                "k": 5,
+                "silhouette_score": 0.2388,
+                "davies_bouldin_index": 0.8596,
+                "calinski_harabasz_index": 10.47,
+                "cluster_sizes": {
+                    "0": 11,
+                    "3": 7,
+                    "4": 2,
+                    "1": 2,
+                    "2": 1
+                }
+            },
+            {
+                "k": 6,
+                "silhouette_score": 0.2343,
+                "davies_bouldin_index": 0.8463,
+                "calinski_harabasz_index": 11.61,
+                "cluster_sizes": {
+                    "1": 7,
+                    "3": 7,
+                    "2": 4,
+                    "4": 2,
+                    "0": 2,
+                    "5": 1
+                }
+            }
+        ]
+    },
+    "academic_limitations": {
+        "sample_size_constraint": "With N=23 district observations, clustering results reflect macro-level administrative archetypes rather than large-N statistical generalization. Small changes in feature scaling or indicator subsets can shift marginal boundary districts.",
+        "density_algorithms_inapplicable": "DBSCAN and density-based methods were formally evaluated and rejected due to sparse distance matrices in small-N spaces, which assign almost all observations to noise or a single monolithic cluster."
+    }
+}

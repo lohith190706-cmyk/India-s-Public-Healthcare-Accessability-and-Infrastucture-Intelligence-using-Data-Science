@@ -1,0 +1,4 @@
+Cluster_ID,Cluster_Name,District_Count,District_List,C_Section_Rate_Mean,C_Section_Rate_Median,LBW_Rate_Mean,LBW_Rate_Median,Early_ANC_Rate_Mean,Early_ANC_Rate_Median,Delivery_Capture_Rate_Mean,Rural_Facility_Share_Mean,Inst_Deliveries_Mean,Inst_Deliveries_Median
+0,Urban & Industrial Tertiary Referral Centres,3,"Kolkata, North 24 Parganas, Paschim Bardhaman",45.72,45.74,25.89,26.07,62.31,69.11,62.31,52.08,250664.0,337850.0
+1,Rural & Semi-Urban Primary Healthcare Backbone,19,"Alipurduar, Bankura, Birbhum, Cooch Behar, Dakshin Dinajpur, Darjeeling, Hooghly, Howrah, Jalpaiguri, Jhargram, Malda, Murshidabad, Nadia, Paschim Medinipur, Purba Bardhaman, Purba Medinipur, Purulia, South 24 Parganas, Uttar Dinajpur",33.65,29.36,21.83,21.13,90.5,90.54,81.25,84.08,286135.0,256345.0
+2,Isolated High-Altitude Hill District,1,Kalimpong,40.71,40.71,7.5,7.5,81.68,81.68,63.25,61.78,7770.0,7770.0

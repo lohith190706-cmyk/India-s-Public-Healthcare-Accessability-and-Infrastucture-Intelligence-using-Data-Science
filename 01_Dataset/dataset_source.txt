@@ -1,0 +1,29 @@
+DATASET SOURCE & METADATA
+=========================
+
+Dataset Name:
+HMIS Data for West Bengal (Year, State and District for All Health Indicators)
+
+Official Source Portal:
+AIKosh / Ministry of Health and Family Welfare (MoHFW), Government of India
+Health Management Information System (HMIS)
+
+Original Portal URL:
+https://aikosh.indiaai.gov.in/home/datasets/all
+
+Geographic Coverage:
+State: West Bengal, India (State Code: 19)
+Districts: 23 Standardized Administrative Districts (Local Government Directory / LGD)
+
+Temporal Coverage:
+14 Financial Years (2008-09 to 2021-22)
+
+File Inventory:
+1. raw_dataset.csv     : Original immutable raw HMIS dataset (243,540 rows x 13 columns)
+2. cleaned_dataset.csv : Cleaned & standardized dataset (242,082 rows x 14 columns)
+
+Key Notes:
+- The raw dataset is preserved completely unchanged.
+- Exact duplicate rows (1,458) were removed in cleaned_dataset.csv.
+- Missing 'value' entries (46,777) are preserved as NaN and tracked via 'is_reported' (1=Reported, 0=Missing) rather than replacing with zero.
+- HMIS reporting templates expanded significantly in 2017-18.

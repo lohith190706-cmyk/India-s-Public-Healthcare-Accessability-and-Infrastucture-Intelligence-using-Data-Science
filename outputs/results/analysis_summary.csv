@@ -1,0 +1,19 @@
+Metric,Value
+Total Observations (Records),"242,082"
+Reported Observations (Non-null),"195,305"
+Unreported / Inapplicable Observations (NaN),"46,777"
+Reporting Completeness (%),80.68%
+Zero Count Observations,"39,662"
+Zero Count Percentage (%),20.31%
+Mean,"38,387.01"
+Median (50th Percentile),318.00
+Mode,0.00
+Standard Deviation,"318,498.31"
+Variance,"101,441,170,909.56"
+Minimum,0.00
+25th Percentile (Q1),3.00
+75th Percentile (Q3),"7,963.00"
+Interquartile Range (IQR),"7,960.00"
+Maximum,"14,284,728.00"
+Skewness (Fisher-Pearson),19.6400
+Kurtosis,490.1108

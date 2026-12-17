@@ -1,0 +1,15 @@
+column_name,data_type,domain_category,description
+fiscal_year,string,Temporal,"Financial year of reporting (e.g., 2008-09 to 2021-22)."
+state,string,Geographic,State name within India ('West Bengal').
+state_code,int64,Geographic,Official Census / MoHFW state identification code (19 for West Bengal).
+district,string,Geographic,"Standardized district name as per Local Government Directory (LGD), 23 districts."
+district_lgd_code,int64,Geographic,Official Ministry of Panchayati Raj / LGD unique district code.
+district_as_per_source,string,Geographic,Original historical reporting name from the source administrative database.
+indicator_head,string,Clinical / Programmatic,"Broad healthcare functional section (e.g., Patient Services, Child Immunisation, ANC)."
+indicator,string,Clinical / Programmatic,Specific measurable public health indicator (599 unique measures).
+facility_category,string,Infrastructure Tier,"Facility breakdown: Public, Private, Rural, Urban, or Combined Total."
+category,string,Demographic Sub-cohort,"Age, clinical sub-type, or classification breakdown (e.g., Total, 6-14 yrs, Above 55 yrs)."
+value,float64,Quantitative Metric,Observed quantitative count or volume in absolute numbers. NaN indicates non-reported.
+unit,string,Measurement Unit,Unit of measurement ('value in Absolute Number').
+is_reported,int64,Data Quality Flag,"Binary flag indicating reporting status (1 = value reported, 0 = non-reported / missing)."
+note,string,Administrative Metadata,Reporting status annotation ('Final / Standard Report' vs 'value: data is provisional').

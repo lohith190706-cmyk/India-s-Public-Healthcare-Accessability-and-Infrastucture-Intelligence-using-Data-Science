@@ -1,0 +1,24 @@
+Feature Name,Domain Category,Data Type,Variance,Selected for ML,Selection Rationale
+district,Identifier,string,N/A,No (Excluded),Administrative categorical label; excluded to avoid spurious distance metrics in unsupervised clustering.
+ANC_Total,Raw Administrative Count,float64,"50,136,174,033.02",No (Filtered Out),Raw count feature strongly correlated with total district population (r > 0.90); redundant with normalized rates.
+BCG_Doses,Raw Administrative Count,float64,"30,363,237,570.00",No (Filtered Out),Raw count feature strongly correlated with total district population (r > 0.90); redundant with normalized rates.
+C_Sections,Raw Administrative Count,float64,"5,532,000,678.77",No (Filtered Out),Raw count feature strongly correlated with total district population (r > 0.90); redundant with normalized rates.
+Early_ANC,Raw Administrative Count,float64,"39,187,306,633.60",No (Filtered Out),Raw count feature strongly correlated with total district population (r > 0.90); redundant with normalized rates.
+IPD_Census,Scale / Volume,float64,"14,039,975,799,535.76",No (Filtered Out),Redundant with core clinical rates.
+Inst_Deliveries,Scale / Volume,float64,"29,459,095,555.81",No (Filtered Out),Raw count feature strongly correlated with total district population (r > 0.90); redundant with normalized rates.
+LBW_Count,Raw Administrative Count,float64,"1,010,082,318.12",No (Filtered Out),Raw count feature strongly correlated with total district population (r > 0.90); redundant with normalized rates.
+Newborns_Weighed,Raw Administrative Count,float64,"25,010,573,628.38",No (Filtered Out),Raw count feature strongly correlated with total district population (r > 0.90); redundant with normalized rates.
+OPV0_Doses,Raw Administrative Count,float64,"21,533,652,749.17",No (Filtered Out),Raw count feature strongly correlated with total district population (r > 0.90); redundant with normalized rates.
+Private,Raw Administrative Count,float64,"2,829,789,619,021.72",No (Filtered Out),Raw facility volume counts; represented more accurately through scale-independent percentage shares.
+Public,Raw Administrative Count,float64,"2,009,771,291,327,915.00",No (Filtered Out),Raw facility volume counts; represented more accurately through scale-independent percentage shares.
+Rural,Raw Administrative Count,float64,"1,234,716,858,489,385.25",No (Filtered Out),Raw facility volume counts; represented more accurately through scale-independent percentage shares.
+Urban,Raw Administrative Count,float64,"265,338,478,398,759.78",No (Filtered Out),Raw facility volume counts; represented more accurately through scale-independent percentage shares.
+C_Section_Rate_Pct,Clinical Quality,float64,154.83,Yes (Selected),Measures surgical delivery intensity vs standard vaginal births; key indicator of tertiary/private intervention.
+Low_Birth_Weight_Rate_Pct,Clinical Quality,float64,25.08,Yes (Selected),"Direct clinical proxy for maternal malnutrition, prenatal care deficits, and high-risk neonatal volume."
+Early_ANC_Registration_Rate_Pct,Clinical Quality,float64,148.12,Yes (Selected),Evaluates primary healthcare community outreach and ASHA-led 1st-trimester registration efficiency.
+Delivery_Capture_Rate_Pct,Clinical Quality,float64,175.24,Yes (Selected),Assesses retention along the maternal care continuum (ratio of institutional births to registered ANC).
+Public_Facility_Share_Pct,Infrastructure Share,float64,4.55,No (Filtered Out),Highly correlated with Rural_Facility_Share_Pct (r = 0.78); Rural share retained for better geographical variance.
+Rural_Facility_Share_Pct,Infrastructure Share,float64,169.21,Yes (Selected),Captures geographic delivery orientation (proportion of services delivered in rural primary healthcare centres).
+Log10_Inst_Deliveries,Scale / Volume,float64,0.17,Yes (Selected),Variance-stabilized log10 metric capturing overall institutional delivery volume without population-scale distortion.
+Log10_IPD_Census,Scale / Volume,float64,0.17,No (Filtered Out),Highly collinear with Log10_Inst_Deliveries (r >= 0.90); delivery volume retained as primary scale proxy.
+Log10_BCG_Doses,Scale / Volume,float64,0.17,No (Filtered Out),Highly collinear with Log10_Inst_Deliveries (r >= 0.90); delivery volume retained as primary scale proxy.

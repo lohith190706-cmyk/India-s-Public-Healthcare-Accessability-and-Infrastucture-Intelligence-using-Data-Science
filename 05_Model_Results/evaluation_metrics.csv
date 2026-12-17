@@ -1,0 +1,7 @@
+Algorithm,k,Inertia,Silhouette_Score,Davies_Bouldin_Index,Calinski_Harabasz_Index,Selected_Model
+K-Means,2,92.21,0.3695,1.3048,10.43,No
+K-Means,3,71.43,0.4282,0.7717,9.32,Yes (Primary)
+K-Means,4,53.04,0.2006,1.0268,10.15,No
+K-Means,5,40.95,0.2091,0.9584,10.66,No
+K-Means,6,30.66,0.2444,0.8289,11.9,No
+Agglomerative Hierarchical (Ward),3,,0.3956,0.8821,9.18,Benchmark

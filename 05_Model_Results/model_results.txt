@@ -1,0 +1,54 @@
+MACHINE LEARNING MODEL RESULTS SUMMARY
+======================================
+
+Project: India's Public Healthcare Accessibility & Infrastructure Intelligence Using Data Science
+Course : Data Science (M23BCA503) | V Semester - CSE (AI) | AY 2026-2027
+
+1. INPUT DATA & FEATURE SELECTION
+---------------------------------
+- Observations (N): 23 standardized districts of West Bengal
+- Total Engineered Features: 23 (rates, facility shares, log-transformed volumes)
+- Selected Orthogonal Features (6):
+  1. C_Section_Rate_Pct
+  2. Low_Birth_Weight_Rate_Pct
+  3. Early_ANC_Registration_Rate_Pct
+  4. Delivery_Capture_Rate_Pct
+  5. Rural_Facility_Share_Pct
+  6. Log10_Inst_Deliveries
+- Preprocessing: StandardScaler (mean = 0, std = 1)
+
+2. PRIMARY MODEL: K-MEANS CLUSTERING (k = 3, random_state = 42, n_init = 20)
+---------------------------------------------------------------------------
+- Optimal k Selected      : 3
+- Inertia (WCSS)          : 71.43
+- Silhouette Score        : 0.4282
+- Davies-Bouldin Index    : 0.7717
+- Calinski-Harabasz Index : 9.32
+
+3. BENCHMARK MODEL: AGGLOMERATIVE HIERARCHICAL CLUSTERING (Ward Linkage, k = 3)
+-------------------------------------------------------------------------------
+- Silhouette Score        : 0.3956
+- Davies-Bouldin Index    : 0.8821
+- Calinski-Harabasz Index : 9.18
+
+4. CLUSTER PROFILES (UNSCALED CLINICAL AVERAGES)
+------------------------------------------------
+- Cluster 0: Urban & Industrial Tertiary Referral Centres (3 Districts)
+  Districts: Kolkata, North 24 Parganas, Paschim Bardhaman
+  Mean C-Section Rate: 45.72% | Mean LBW Rate: 25.89% | Mean Early ANC: 62.31% | Rural Share: 52.08%
+
+- Cluster 1: Rural & Semi-Urban Primary Healthcare Backbone (19 Districts)
+  Districts: Alipurduar, Bankura, Birbhum, Cooch Behar, Dakshin Dinajpur, Darjeeling,
+             Hooghly, Howrah, Jalpaiguri, Jhargram, Malda, Murshidabad, Nadia,
+             Paschim Medinipur, Purba Bardhaman, Purba Medinipur, Purulia,
+             South 24 Parganas, Uttar Dinajpur
+  Mean C-Section Rate: 33.65% | Mean LBW Rate: 21.83% | Mean Early ANC: 90.50% | Rural Share: 84.08%
+
+- Cluster 2: Isolated High-Altitude Hill District (1 District)
+  Districts: Kalimpong
+  Mean C-Section Rate: 40.71% | Mean LBW Rate: 7.50% | Mean Early ANC: 81.68% | Rural Share: 61.78%
+
+5. STATISTICAL LIMITATION
+-------------------------
+With only N = 23 district observations, clustering results represent exploratory macro-level
+healthcare infrastructure archetypes rather than definitive large-sample classifications.
