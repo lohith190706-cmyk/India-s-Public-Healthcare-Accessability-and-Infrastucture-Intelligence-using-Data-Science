@@ -3,7 +3,7 @@
 **Institution:** Maharaja Institute of Technology Mysore — Department of CSE (Artificial Intelligence)  
 **Course:** Data Science (`M23BCA503`) | V Semester | Academic Year 2026–2027  
 **Under the Guidance of:** Prof. Ganpath Singh B. (Assistant Professor, Dept. of CSE-AI, MIT Mysore)  
-**Presented By:** Chandrashekhar M D (`4MH24CA010`) & H Lohith (`4MH24CA018`)
+**Presented By:** H Lohith (`4MH24CA018`)
 
 ---
 
