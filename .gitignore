@@ -1,0 +1,19 @@
+# Large datasets
+01_Dataset/raw_dataset.csv
+01_Dataset/cleaned_dataset.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
